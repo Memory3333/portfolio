@@ -5,68 +5,116 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Memory Chibwe — Data Science & Digital Technology</title>
 <meta name="description" content="Portfolio of Memory Chibwe: MSc Applied Data Science student, co-founder of MlimiEye, working on ML, GIS and digital data systems for development in Malawi.">
-<meta name="theme-color" content="#121c18">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230a0f0d'/><text x='50' y='68' font-size='56' font-family='monospace' font-weight='700' fill='%2352f2b0' text-anchor='middle'>MC</text></svg>">
+<meta name="theme-color" content="#0c1512">
+<meta name="author" content="Memory Chibwe">
+<link rel="canonical" href="https://memory3333.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Memory Chibwe — Data Science & Digital Technology">
+<meta property="og:description" content="MSc Applied Data Science student and co-founder of MlimiEye. Machine learning, GIS and digital data systems for development in Malawi.">
+<meta property="og:url" content="https://memory3333.github.io/portfolio/">
+<meta property="og:image" content="https://memory3333.github.io/portfolio/images/avatar-still.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Memory Chibwe — Data Science & Digital Technology">
+<meta name="twitter:description" content="MSc Applied Data Science student and co-founder of MlimiEye.">
+<meta name="twitter:image" content="https://memory3333.github.io/portfolio/images/avatar-still.png">
+<link rel="icon" type="image/png" href="images/avatar-still.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#about">Skip to content</a>
 <div class="bg-aurora" aria-hidden="true"></div>
 <div class="bg-grid" aria-hidden="true"></div>
 <canvas id="net" aria-hidden="true"></canvas>
+<canvas id="jelly" aria-hidden="true"></canvas>
 <div class="spotlight" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-<div class="layout">
-  <!-- ============ SIDEBAR (Brittany Chiang-style sticky column) ============ -->
-  <header class="side">
-    <div class="side-top">
-      <div class="avatar"><img src="photo.jpg" alt="Portrait of Memory Chibwe" width="640" height="640"></div>
-      <p class="status"><span class="pulse"></span> Open to opportunities</p>
-      <h1 class="name">Memory<br><span class="grad">Chibwe</span></h1>
-      <h2 class="role">Data Science &amp; Digital Technology</h2>
-      <p class="typer mono" aria-hidden="true">&gt; <span id="typer"></span><i class="caret2"></i></p>
-      <p class="tagline">I turn field data, machine learning and maps into tools that help farmers, communities and donors make better decisions.</p>
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" href="#home" aria-label="Memory Chibwe, back to top">
+      <span class="logo-mark">MC</span>
+      <span class="logo-text">Memory Chibwe</span>
+    </a>
+    <nav class="nav-menu" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Stack</a>
+      <a href="#education">Education</a>
+      <a href="cv/Memory_Chibwe_CV.pdf" download="Memory_Chibwe_CV.pdf">CV</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile sections" hidden>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Stack</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+  <a href="cv/Memory_Chibwe_CV.pdf" download="Memory_Chibwe_CV.pdf">Download CV ↓</a>
+</nav>
+<a class="to-top" id="toTop" href="#home" aria-label="Back to top">↑</a>
 
-      <nav class="nav" aria-label="Sections">
-        <a href="#about" class="active"><i></i><span>About</span></a>
-        <a href="#experience"><i></i><span>Experience</span></a>
-        <a href="#projects"><i></i><span>Projects</span></a>
-        <a href="#skills"><i></i><span>Skills</span></a>
-        <a href="#education"><i></i><span>Education</span></a>
-        <a href="#contact"><i></i><span>Contact</span></a>
-      </nav>
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="status"><span class="pulse"></span> Open to research and data collaborations</p>
+        <h1 class="name">Hi, I'm <span class="grad">Memory Chibwe</span></h1>
+        <h2 class="typer mono" aria-label="Data science and digital technology">&gt; <span id="typer"></span><i class="caret2"></i></h2>
+        <p class="intro">I turn field data, machine learning and maps into tools that help farmers, communities and donors make better decisions. MSc Applied Data Science student and co-founder of MlimiEye.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">See my projects <span>→</span></a>
+          <a class="btn ghost" href="cv/Memory_Chibwe_CV.pdf" download="Memory_Chibwe_CV.pdf">Download CV <span>↓</span></a>
+        </div>
+        <div class="badges">
+          <a class="badge-link b-blue" href="https://www.linkedin.com/search/results/all/?keywords=Memory%20Chibwe" target="_blank" rel="noopener"><span class="b-label"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</span><span class="b-value">Connect</span></a>
+          <a class="badge-link b-green" href="https://github.com/Memory3333" target="_blank" rel="noopener"><span class="b-label"><i class="fa-brands fa-github"></i> GitHub</span><span class="b-value">Follow</span></a>
+          <a class="badge-link b-sky" href="mailto:memorylouisechibwe@gmail.com"><span class="b-label"><i class="fa-solid fa-envelope"></i> Email</span><span class="b-value">Say hi</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="photo-wrap">
+          <img class="profile-photo avatar-anim" src="images/avatar-still.webp" data-anim="images/avatar-animated.webp" alt="Futuristic portrait of Memory Chibwe" width="420" height="420">
+          <span class="chip chip-1"><i class="fa-solid fa-brain"></i> ML</span>
+          <span class="chip chip-2"><i class="fa-solid fa-seedling"></i> AgriTech</span>
+          <span class="chip chip-3"><i class="fa-solid fa-satellite"></i> GIS</span>
+        </div>
+      </div>
     </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to About"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
 
-    <ul class="socials">
-      <li><a href="mailto:memorylouisechibwe@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></a></li>
-      <li><a href="https://www.linkedin.com/search/results/all/?keywords=Memory%20Chibwe" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.6c.7-1.2 2-1.9 3.6-1.9 3 0 3.4 2 3.4 4.5V20h-4v-6c0-1.3 0-2.5-1.600-2.500S14 12.600 14 14v6h-4z"/></svg></a></li>
-      <li><a href="tel:+265993510440" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></li>
-    </ul>
-  </header>
-
-  <!-- ============ MAIN ============ -->
-  <main class="main">
-
+  <div class="container">
     <!-- ABOUT -->
     <section id="about" class="sec">
       <h3 class="sec-title reveal"><span>01.</span> About</h3>
 
-      <!-- IDE-style code window (Tamal Sen-style) -->
-      <div class="ide reveal">
-        <div class="ide-bar">
-          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-          <span class="ide-tab">memory.py</span>
+      <div class="about-grid">
+        <div class="ide reveal">
+          <div class="ide-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="ide-tab">memory.py</span>
+          </div>
+          <pre class="code" id="code" aria-label="Short profile as a Python class"></pre>
         </div>
-        <pre class="code" id="code" aria-label="Short profile as a Python dictionary"></pre>
-      </div>
 
-      <div class="about-text reveal">
-        <p>I'm an <strong>MSc Applied Data Science</strong> student at the Lilongwe University of Agriculture and Natural Resources (LUANAR), with a BSc in Human Sciences and Community Services. I've collected and managed field data for <strong>UNDP</strong>, the <strong>International Potato Center</strong> and the <strong>Ministry of Gender</strong>, working with households across several districts on climate resilience, food security and social protection.</p>
-        <p>I work in <strong>Python, R, Excel, KoboToolbox and ODK</strong>, and I've trained in machine learning with Raspberry Pi and in GIS and remote sensing. I co-founded <strong>MlimiEye</strong>, an AI platform for managing farm diseases and produce inventory.</p>
-        <p class="interests"><b>Research interests:</b> machine learning and data science for development, digital data systems, climate resilience, food security, and technology skills for women and youth.</p>
+        <div class="about-text reveal">
+          <p>I'm an <strong>MSc Applied Data Science</strong> student at the Lilongwe University of Agriculture and Natural Resources (LUANAR), with a BSc in Human Sciences and Community Services. I've collected and managed field data for <strong>UNDP</strong>, the <strong>International Potato Center</strong> and the <strong>Ministry of Gender</strong>, working with households across several districts on climate resilience, food security and social protection.</p>
+          <p>I work in <strong>Python, R, Excel, KoboToolbox and ODK</strong>, and I've trained in machine learning with Raspberry Pi and in GIS and remote sensing. I co-founded <strong>MlimiEye</strong>, an AI platform for managing farm diseases and produce inventory.</p>
+          <p class="interests"><b>Research interests:</b> machine learning and data science for development, digital data systems, climate resilience, food security, and technology skills for women and youth.</p>
+        </div>
       </div>
 
       <div class="stats">
@@ -132,9 +180,14 @@
       <div class="cards">
         <article class="card feature reveal">
           <div class="card-glow"></div>
-          <div class="badge">Co-founder · 2026 — present</div>
-          <h4>MlimiEye</h4>
-          <p class="sub">AI platform for farm disease management and produce inventory, Malawi</p>
+          <div class="card-head">
+            <div>
+              <div class="badge">Co-founder · 2026 — present</div>
+              <h4>MlimiEye</h4>
+              <p class="sub">AI platform for farm disease management and produce inventory, Malawi</p>
+            </div>
+            <div class="logo" title="Lilongwe University of Agriculture and Natural Resources"><img src="images/logos/luanar.png" alt="LUANAR logo" width="200" height="200" loading="lazy"></div>
+          </div>
           <ul>
             <li>Farmers photograph a leaf to identify likely diseases and get treatment advice, <b>offline</b>.</li>
             <li>Weather-based risk alerts and an assistant in <b>English and Chichewa</b>.</li>
@@ -147,9 +200,14 @@
 
         <article class="card reveal">
           <div class="card-glow"></div>
-          <div class="badge">Co-developer · Oct 2026 — present</div>
-          <h4>ERP &amp; Online Ordering System</h4>
-          <p class="sub">Nthawi Farms Limited, Malawi</p>
+          <div class="card-head">
+            <div>
+              <div class="badge">Co-developer · Oct 2026 — present</div>
+              <h4>ERP &amp; Online Ordering System</h4>
+              <p class="sub">Nthawi Farms Limited, Malawi</p>
+            </div>
+            <div class="logo" title="Nthawi Farms Limited"><img src="images/logos/nthawi.png" alt="Nthawi Farms logo" width="200" height="200" loading="lazy"></div>
+          </div>
           <ul>
             <li>ERP that automates payroll and other business processes.</li>
             <li>Web app where customers order and track products; partners and distributors register and order.</li>
@@ -171,23 +229,58 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
+    <!-- TECH STACK -->
     <section id="skills" class="sec">
-      <h3 class="sec-title reveal"><span>04.</span> Skills</h3>
+      <h3 class="sec-title reveal"><span>04.</span> Tech stack</h3>
 
-      <div class="skill-grid">
-        <div class="skill reveal"><h5>Programming &amp; analysis</h5><div class="tags big"><span>Python</span><span>R</span><span>Excel (advanced)</span></div></div>
-        <div class="skill reveal"><h5>Web development</h5><div class="tags big"><span>Django</span><span>React</span><span>PostgreSQL</span></div></div>
-        <div class="skill reveal"><h5>Machine learning &amp; hardware</h5><div class="tags big"><span>ML methods</span><span>Raspberry Pi</span></div></div>
-        <div class="skill reveal"><h5>Digital data collection</h5><div class="tags big"><span>KoboToolbox</span><span>ODK</span><span>Form design</span><span>Pre-testing</span></div></div>
-        <div class="skill reveal"><h5>Geospatial analysis</h5><div class="tags big"><span>GIS</span><span>Remote sensing</span><span>Flood mapping</span></div></div>
-        <div class="skill reveal"><h5>Monitoring &amp; reporting</h5><div class="tags big"><span>MEAL frameworks</span><span>Indicator tracking</span><span>Donor updates</span></div></div>
-      </div>
-
-      <div class="marquee reveal" aria-hidden="true">
-        <div class="track">
-          <span>Python</span><span>R</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>KoboToolbox</span><span>ODK</span><span>GIS</span><span>Remote Sensing</span><span>Raspberry Pi</span><span>Machine Learning</span><span>MEAL</span>
-          <span>Python</span><span>R</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>KoboToolbox</span><span>ODK</span><span>GIS</span><span>Remote Sensing</span><span>Raspberry Pi</span><span>Machine Learning</span><span>MEAL</span>
+      <div class="stack-grid">
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-code"></i> Programming &amp; analysis</h5>
+          <div class="tools">
+            <span class="tool"><i class="devicon-python-plain colored"></i> Python</span>
+            <span class="tool"><i class="fa-brands fa-r-project c-blue"></i> R</span>
+            <span class="tool"><i class="fa-solid fa-table-cells c-green"></i> Excel (advanced)</span>
+          </div>
+        </div>
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-globe"></i> Web development</h5>
+          <div class="tools">
+            <span class="tool"><i class="devicon-django-plain c-green"></i> Django</span>
+            <span class="tool"><i class="devicon-react-original colored"></i> React</span>
+            <span class="tool"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+          </div>
+        </div>
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-microchip"></i> Machine learning &amp; hardware</h5>
+          <div class="tools">
+            <span class="tool"><i class="fa-solid fa-brain c-purple"></i> ML methods</span>
+            <span class="tool"><i class="devicon-raspberrypi-line colored"></i> Raspberry Pi</span>
+          </div>
+        </div>
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-clipboard-check"></i> Digital data collection</h5>
+          <div class="tools">
+            <span class="tool"><i class="fa-solid fa-clipboard-list c-blue"></i> KoboToolbox</span>
+            <span class="tool"><i class="fa-solid fa-mobile-screen c-green"></i> ODK</span>
+            <span class="tool"><i class="fa-solid fa-pen-ruler c-purple"></i> Form design</span>
+            <span class="tool"><i class="fa-solid fa-vial c-blue"></i> Pre-testing</span>
+          </div>
+        </div>
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-earth-africa"></i> Geospatial analysis</h5>
+          <div class="tools">
+            <span class="tool"><i class="fa-solid fa-layer-group c-green"></i> GIS</span>
+            <span class="tool"><i class="fa-solid fa-satellite c-blue"></i> Remote sensing</span>
+            <span class="tool"><i class="fa-solid fa-water c-blue"></i> Flood mapping</span>
+          </div>
+        </div>
+        <div class="stack-card reveal">
+          <h5><i class="fa-solid fa-chart-pie"></i> Monitoring &amp; reporting</h5>
+          <div class="tools">
+            <span class="tool"><i class="fa-solid fa-chart-line c-green"></i> MEAL frameworks</span>
+            <span class="tool"><i class="fa-solid fa-bullseye c-purple"></i> Indicator tracking</span>
+            <span class="tool"><i class="fa-solid fa-file-lines c-blue"></i> Donor updates</span>
+          </div>
         </div>
       </div>
 
@@ -199,8 +292,8 @@
       <h3 class="sec-title reveal"><span>05.</span> Education &amp; Training</h3>
 
       <div class="edu">
-        <div class="edu-item reveal"><b>2025 — 2027</b><h4>MSc Applied Data Science <small>in progress</small></h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
-        <div class="edu-item reveal"><b>2021 — 2025</b><h4>BSc Human Sciences &amp; Community Services</h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
+        <div class="edu-item reveal"><img class="edu-logo" src="images/logos/luanar.png" alt="LUANAR logo" width="44" height="44" loading="lazy"><b>2025 — 2027</b><h4>MSc Applied Data Science <small>in progress</small></h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
+        <div class="edu-item reveal"><img class="edu-logo" src="images/logos/luanar.png" alt="LUANAR logo" width="44" height="44" loading="lazy"><b>2021 — 2025</b><h4>BSc Human Sciences &amp; Community Services</h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
         <div class="edu-item reveal"><b>2015 — 2019</b><h4>Malawi School Certificate of Education</h4><p>Zingwangwa Secondary School</p></div>
       </div>
 
@@ -220,7 +313,7 @@
       <div class="lead">
         <div class="lead-item reveal"><h5>Vice Chairperson</h5><span>Bunda Peer Educators Club · 2021 — 2025</span><p>Planned and ran peer education sessions and reported on results.</p></div>
         <div class="lead-item reveal"><h5>Secretary</h5><span>Green Girls Platform, Bunda · 2021 — 2025</span><p>Organised community environmental programmes and wrote reports for 50+ sessions.</p></div>
-        <div class="lead-item reveal"><h5>Member</h5><span>Bunda Gender Activist Club</span><p>Active in campus gender advocacy.</p></div>
+        <div class="lead-item reveal"><h5>Member</h5><span>Bunda Gender Activist Club</span><p>Member of the campus gender advocacy club.</p></div>
       </div>
     </section>
 
@@ -229,12 +322,20 @@
       <p class="mono green reveal">06. What's next?</p>
       <h3 class="big reveal">Let's build something<br>that <span class="grad">matters</span>.</h3>
       <p class="reveal">I'm open to research, data and digital technology roles, and to collaborations on climate resilience, food security and AI for agriculture. Referees are available on request.</p>
-      <a class="btn reveal" href="mailto:memorylouisechibwe@gmail.com">Say hello <span>→</span></a>
+      <div class="btn-row reveal">
+        <a class="btn" href="mailto:memorylouisechibwe@gmail.com">Say hello <span>→</span></a>
+        <a class="btn ghost" href="cv/Memory_Chibwe_CV.pdf" download="Memory_Chibwe_CV.pdf">Download CV <span>↓</span></a>
+      </div>
+      <div class="badges reveal">
+        <a class="badge-link b-blue" href="https://www.linkedin.com/search/results/all/?keywords=Memory%20Chibwe" target="_blank" rel="noopener"><span class="b-label"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</span><span class="b-value">Connect</span></a>
+        <a class="badge-link b-green" href="https://github.com/Memory3333" target="_blank" rel="noopener"><span class="b-label"><i class="fa-brands fa-github"></i> GitHub</span><span class="b-value">Follow</span></a>
+        <a class="badge-link b-sky" href="mailto:memorylouisechibwe@gmail.com"><span class="b-label"><i class="fa-solid fa-envelope"></i> Email</span><span class="b-value">Say hi</span></a>
+      </div>
       <p class="loc reveal">Lilongwe, Malawi · +265 993 510 440</p>
       <footer class="foot">Designed &amp; built for Memory Chibwe · <span id="yr"></span></footer>
     </section>
-  </main>
-</div>
+  </div>
+</main>
 
 <script src="script.js"></script>
 </body>

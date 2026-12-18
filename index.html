@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Chibwe — Data Science & Digital Technology</title>
+<meta name="description" content="Portfolio of Memory Chibwe: MSc Applied Data Science student, co-founder of MlimiEye, working on ML, GIS and digital data systems for development in Malawi.">
+<meta name="theme-color" content="#121c18">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230a0f0d'/><text x='50' y='68' font-size='56' font-family='monospace' font-weight='700' fill='%2352f2b0' text-anchor='middle'>MC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-aurora" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="spotlight" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<div class="layout">
+  <!-- ============ SIDEBAR (Brittany Chiang-style sticky column) ============ -->
+  <header class="side">
+    <div class="side-top">
+      <div class="avatar"><img src="photo.jpg" alt="Portrait of Memory Chibwe" width="640" height="640"></div>
+      <p class="status"><span class="pulse"></span> Open to opportunities</p>
+      <h1 class="name">Memory<br><span class="grad">Chibwe</span></h1>
+      <h2 class="role">Data Science &amp; Digital Technology</h2>
+      <p class="typer mono" aria-hidden="true">&gt; <span id="typer"></span><i class="caret2"></i></p>
+      <p class="tagline">I turn field data, machine learning and maps into tools that help farmers, communities and donors make better decisions.</p>
+
+      <nav class="nav" aria-label="Sections">
+        <a href="#about" class="active"><i></i><span>About</span></a>
+        <a href="#experience"><i></i><span>Experience</span></a>
+        <a href="#projects"><i></i><span>Projects</span></a>
+        <a href="#skills"><i></i><span>Skills</span></a>
+        <a href="#education"><i></i><span>Education</span></a>
+        <a href="#contact"><i></i><span>Contact</span></a>
+      </nav>
+    </div>
+
+    <ul class="socials">
+      <li><a href="mailto:memorylouisechibwe@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/search/results/all/?keywords=Memory%20Chibwe" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.6c.7-1.2 2-1.9 3.6-1.9 3 0 3.4 2 3.4 4.5V20h-4v-6c0-1.3 0-2.5-1.600-2.500S14 12.600 14 14v6h-4z"/></svg></a></li>
+      <li><a href="tel:+265993510440" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></li>
+    </ul>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main class="main">
+
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+      <h3 class="sec-title reveal"><span>01.</span> About</h3>
+
+      <!-- IDE-style code window (Tamal Sen-style) -->
+      <div class="ide reveal">
+        <div class="ide-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="ide-tab">memory.py</span>
+        </div>
+        <pre class="code" id="code" aria-label="Short profile as a Python dictionary"></pre>
+      </div>
+
+      <div class="about-text reveal">
+        <p>I'm an <strong>MSc Applied Data Science</strong> student at the Lilongwe University of Agriculture and Natural Resources (LUANAR), with a BSc in Human Sciences and Community Services. I've collected and managed field data for <strong>UNDP</strong>, the <strong>International Potato Center</strong> and the <strong>Ministry of Gender</strong>, working with households across several districts on climate resilience, food security and social protection.</p>
+        <p>I work in <strong>Python, R, Excel, KoboToolbox and ODK</strong>, and I've trained in machine learning with Raspberry Pi and in GIS and remote sensing. I co-founded <strong>MlimiEye</strong>, an AI platform for managing farm diseases and produce inventory.</p>
+        <p class="interests"><b>Research interests:</b> machine learning and data science for development, digital data systems, climate resilience, food security, and technology skills for women and youth.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal"><b data-count="200" data-suffix="+">0</b><span>Social Cash Transfer households surveyed</span></div>
+        <div class="stat reveal"><b data-count="100" data-suffix="+">0</b><span>households in the UNDP baseline</span></div>
+        <div class="stat reveal"><b data-count="80" data-suffix="+">0</b><span>respondents interviewed for CIP</span></div>
+        <div class="stat reveal"><b data-count="98" data-suffix="%">0</b><span>data completeness achieved</span></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="sec">
+      <h3 class="sec-title reveal"><span>02.</span> Experience</h3>
+
+      <ol class="timeline">
+        <li class="job reveal">
+          <div class="when">Aug 2026 — Present</div>
+          <div class="what">
+            <h4>Volunteer, Monitoring &amp; Evaluation <em>· Mfulu Freedom Foundation</em></h4>
+            <p>Help develop and review the MEAL framework: indicators, targets and reporting timelines. Maintain the indicator tracking table that follows programme activities against targets, and prepare progress reports for the founder and programme team.</p>
+            <div class="tags"><span>MEAL</span><span>Indicator tracking</span><span>Reporting</span></div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="when">Jan 2026</div>
+          <div class="what">
+            <h4>Research Assistant, M&amp;E Data Collection <em>· International Potato Center (CIP) &amp; Primeline Consulting</em></h4>
+            <p>Collected data from 80+ respondents across stakeholder groups with 98% data completeness. The data went into the mid-term evaluation report used to guide donor investment decisions.</p>
+            <div class="tags"><span>Data collection</span><span>Evaluation</span></div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="when">2026 — Sep 2026</div>
+          <div class="what">
+            <h4>Volunteer Associate, Funds &amp; Partnerships <em>· Association of Privacy Lawyers in Africa (APLA)</em></h4>
+            <p>Built a funding opportunities tracker covering leads, deadlines and partnership status. Prepared a funding leads report for leadership and kept records of outcomes across 3 workstreams.</p>
+            <div class="tags"><span>Tracking</span><span>Partnerships</span><span>Remote</span></div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="when">Oct 2025</div>
+          <div class="what">
+            <h4>Research Assistant, Baseline Study <em>· LUANAR / UNDP Malawi, CRIM-II</em></h4>
+            <p>Surveyed 100+ households in Mzimba and Kasungu on climate vulnerability, food security and resilience. Helped design and pre-test the data collection tools; data consistency rose by 20% from pilot to full survey.</p>
+            <div class="tags"><span>KoboToolbox</span><span>ODK</span><span>Survey design</span></div>
+          </div>
+        </li>
+        <li class="job reveal">
+          <div class="when">Jun — Nov 2024</div>
+          <div class="what">
+            <h4>Intern, Programme Performance Tracking <em>· Ministry of Gender, Community Development &amp; Social Welfare</em></h4>
+            <p>Collected data from 200+ Social Cash Transfer households in 3 communities and compiled monthly progress reports. Worked with IOM on documentation for the Reintegration Program, evidence that supported a Catholic Relief Services proposal and secured continuation funding.</p>
+            <div class="tags"><span>Social protection</span><span>IOM</span><span>Reporting</span></div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="sec">
+      <h3 class="sec-title reveal"><span>03.</span> Projects</h3>
+
+      <div class="cards">
+        <article class="card feature reveal">
+          <div class="card-glow"></div>
+          <div class="badge">Co-founder · 2026 — present</div>
+          <h4>MlimiEye</h4>
+          <p class="sub">AI platform for farm disease management and produce inventory, Malawi</p>
+          <ul>
+            <li>Farmers photograph a leaf to identify likely diseases and get treatment advice, <b>offline</b>.</li>
+            <li>Weather-based risk alerts and an assistant in <b>English and Chichewa</b>.</li>
+            <li>Produce verification for processors, exporters and lenders, with AI bag counting, quality grading and partner-lab testing.</li>
+            <li>Expanding from groundnut to soybean, pigeon pea and sunflower; a CNN disease model is training on crop leaf photos.</li>
+          </ul>
+          <p class="note">Linked to the LUANAR project <i>Integrated AI System for Groundnut Disease Prediction in Malawi</i>.</p>
+          <div class="tags"><span>CNN</span><span>Computer vision</span><span>Offline-first</span><span>AgriTech</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-glow"></div>
+          <div class="badge">Co-developer · Oct 2026 — present</div>
+          <h4>ERP &amp; Online Ordering System</h4>
+          <p class="sub">Nthawi Farms Limited, Malawi</p>
+          <ul>
+            <li>ERP that automates payroll and other business processes.</li>
+            <li>Web app where customers order and track products; partners and distributors register and order.</li>
+          </ul>
+          <div class="tags"><span>Django</span><span>React</span><span>PostgreSQL</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-glow"></div>
+          <div class="badge">Tool · Volunteer work</div>
+          <h4>Funding Opportunities Tracker</h4>
+          <p class="sub">Association of Privacy Lawyers in Africa</p>
+          <ul>
+            <li>Tracks leads, deadlines and partnership status in one view.</li>
+            <li>Feeds the funding leads report presented to leadership.</li>
+          </ul>
+          <div class="tags"><span>Excel</span><span>Reporting</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="sec">
+      <h3 class="sec-title reveal"><span>04.</span> Skills</h3>
+
+      <div class="skill-grid">
+        <div class="skill reveal"><h5>Programming &amp; analysis</h5><div class="tags big"><span>Python</span><span>R</span><span>Excel (advanced)</span></div></div>
+        <div class="skill reveal"><h5>Web development</h5><div class="tags big"><span>Django</span><span>React</span><span>PostgreSQL</span></div></div>
+        <div class="skill reveal"><h5>Machine learning &amp; hardware</h5><div class="tags big"><span>ML methods</span><span>Raspberry Pi</span></div></div>
+        <div class="skill reveal"><h5>Digital data collection</h5><div class="tags big"><span>KoboToolbox</span><span>ODK</span><span>Form design</span><span>Pre-testing</span></div></div>
+        <div class="skill reveal"><h5>Geospatial analysis</h5><div class="tags big"><span>GIS</span><span>Remote sensing</span><span>Flood mapping</span></div></div>
+        <div class="skill reveal"><h5>Monitoring &amp; reporting</h5><div class="tags big"><span>MEAL frameworks</span><span>Indicator tracking</span><span>Donor updates</span></div></div>
+      </div>
+
+      <div class="marquee reveal" aria-hidden="true">
+        <div class="track">
+          <span>Python</span><span>R</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>KoboToolbox</span><span>ODK</span><span>GIS</span><span>Remote Sensing</span><span>Raspberry Pi</span><span>Machine Learning</span><span>MEAL</span>
+          <span>Python</span><span>R</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>KoboToolbox</span><span>ODK</span><span>GIS</span><span>Remote Sensing</span><span>Raspberry Pi</span><span>Machine Learning</span><span>MEAL</span>
+        </div>
+      </div>
+
+      <p class="other reveal"><b>Also:</b> community-based fieldwork · stakeholder coordination · training &amp; peer education · record keeping &amp; documentation · English (fluent) · Chichewa (native)</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="sec">
+      <h3 class="sec-title reveal"><span>05.</span> Education &amp; Training</h3>
+
+      <div class="edu">
+        <div class="edu-item reveal"><b>2025 — 2027</b><h4>MSc Applied Data Science <small>in progress</small></h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
+        <div class="edu-item reveal"><b>2021 — 2025</b><h4>BSc Human Sciences &amp; Community Services</h4><p>Lilongwe University of Agriculture and Natural Resources (LUANAR)</p></div>
+        <div class="edu-item reveal"><b>2015 — 2019</b><h4>Malawi School Certificate of Education</h4><p>Zingwangwa Secondary School</p></div>
+      </div>
+
+      <h4 class="sub-title reveal">Certifications</h4>
+      <ul class="certs">
+        <li class="reveal"><b>2025</b> Data Collection &amp; Machine Learning using Raspberry Pi <i>ACEPA, LUANAR</i></li>
+        <li class="reveal"><b>2025</b> GIS for Humanitarian Action <i>UNOSAT / UNITAR</i></li>
+        <li class="reveal"><b>2025</b> Remote Sensing &amp; GIS for Flood Mapping <i>UNITAR</i></li>
+        <li class="reveal"><b>2025</b> Intro to Displacement Tracking &amp; Data Analysis <i>UNITAR</i></li>
+        <li class="reveal"><b>2025</b> Monitoring, Evaluation, Accountability &amp; Learning <i>DisasterReady</i></li>
+        <li class="reveal"><b>2024</b> Data Analytics for Social Research <i>Women in Tech Malawi</i></li>
+        <li class="reveal"><b>2024</b> Inclusive Development Programming <i>IBM</i></li>
+        <li class="reveal"><b>2023</b> Peer Education &amp; Social Equity Training <i>LUANAR</i></li>
+      </ul>
+
+      <h4 class="sub-title reveal">Leadership</h4>
+      <div class="lead">
+        <div class="lead-item reveal"><h5>Vice Chairperson</h5><span>Bunda Peer Educators Club · 2021 — 2025</span><p>Planned and ran peer education sessions and reported on results.</p></div>
+        <div class="lead-item reveal"><h5>Secretary</h5><span>Green Girls Platform, Bunda · 2021 — 2025</span><p>Organised community environmental programmes and wrote reports for 50+ sessions.</p></div>
+        <div class="lead-item reveal"><h5>Member</h5><span>Bunda Gender Activist Club</span><p>Active in campus gender advocacy.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="sec contact">
+      <p class="mono green reveal">06. What's next?</p>
+      <h3 class="big reveal">Let's build something<br>that <span class="grad">matters</span>.</h3>
+      <p class="reveal">I'm open to research, data and digital technology roles, and to collaborations on climate resilience, food security and AI for agriculture. Referees are available on request.</p>
+      <a class="btn reveal" href="mailto:memorylouisechibwe@gmail.com">Say hello <span>→</span></a>
+      <p class="loc reveal">Lilongwe, Malawi · +265 993 510 440</p>
+      <footer class="foot">Designed &amp; built for Memory Chibwe · <span id="yr"></span></footer>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
